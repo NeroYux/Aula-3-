@@ -1,0 +1,161 @@
+.header{
+    display: flex;
+    text-align: center;
+    border: solid 2px blue;
+    justify-content: space-between;
+    align-items: center;
+    color: green;
+    /* height: 140px; */
+    background-color: bisque;
+}
+
+.cssFoto{
+    size: 7%;
+    width: 7%;
+    position: absolute;
+    top: 2%;
+    left: 1%;
+}
+
+.javaFoto{
+    size: 7%;
+    width: 7%;
+    position: absolute;
+    top: 2%;
+    right: 1%;
+}
+
+.links{
+    margin-top: 0%;
+    text-align: center;
+    background-color: aqua;
+    /* padding: 10px; */
+}
+
+.links a{
+    display: inline-block;
+    margin: 0 50px;
+    color: darkred;
+}
+
+.intro{
+    text-align: center;
+}
+
+.texto1{
+    text-align: center;
+    font: Sans-Serif;
+    size: 20pt;
+    color: indigo;
+}
+
+.texto2{
+    text-align: center;
+    font: Sans-Serif;
+    size: 20pt;
+    color: indigo;
+}
+
+.texto3{
+    text-align: center;
+    font: Sans-Serif;
+    size: 20pt;
+    color: indigo;
+}
+
+.corpo{
+    background-color: lightgrey;
+}
+
+.livro{
+    text-align: center;
+}
+
+.ProjAlgoritmos{
+    size: 10%;
+    width: 10%;
+    position: absolute;
+    top: 58%;
+    left: 31%;
+}
+
+.cLivro{
+    size: 12%;
+    width: 12%;
+    position: absolute;
+    top: 58%;
+    left: 44%;
+}
+
+.javaLivro{
+    size: 10%;
+    width: 10%;
+    position: relative;
+    top: 60%;
+    left: 59%;
+}
+
+.aprenda{
+    text-align: center;
+}
+
+.youtube{
+    height: 10%;
+    width: 10%;
+    position: absolute;
+    top: 94%;
+    left: 37%;
+}
+
+.mapa{
+    height: 10%;
+    width: 10%;
+    position: relative;
+    top: 80%;
+    left: 51%;
+}
+
+.contatos{
+    text-align: center;
+}
+
+.listaContatos{
+    border: dashed red 3px;
+    margin: 20px auto;
+}
+
+.listaContatos th, 
+.listaContatos tr{
+    border: 2px solid red;
+}
+
+.sites{
+    background-color: yellow;
+    align-items: center;
+    text-align: center;
+    display: inline;
+}
+
+.end{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+    background-color: bisque;
+}
+
+.cssFoto2{
+    size: 2%;
+    width: 2%;
+    position: absolute;
+    top: 153%;
+    left: 94%;
+}
+
+.htmlFoto{
+    size: 3%;
+    width: 3%;
+    position: absolute;
+    top: 153%;
+    right: 94%;
+}
